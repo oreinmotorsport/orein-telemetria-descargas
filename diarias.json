@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-11-29T13:35:13Z",
+ "actualizado": "2026-11-29T22:44:49Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -186,14 +186,14 @@
    "meta_car": {
     "name": "BMW M Hybrid V8 '25",
     "image": "/storage/car_thumbnails/car3604.png",
-    "entries": 58
+    "entries": 57
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Porsche 963 '24",
      "image": "/storage/car_thumbnails/car3607.png",
-     "entries": 33
+     "entries": 34
     },
     {
      "name": "Peugeot 9X8 '25",
