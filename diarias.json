@@ -1,30 +1,30 @@
 {
  "estado": "ok",
- "actualizado": "2026-11-29T22:44:49Z",
+ "actualizado": "2026-11-30T08:44:38Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
    "race_type": "A",
-   "track_name": "Kyoto Driving Park - Miyabi",
-   "track_photo": "/site-assets/TrackPhotos/Kyoto Driving Park - Yamagiwa_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/KyotoDrivingPark-Miyabi-Center.svg",
-   "laps": 8,
-   "car_class": "Gr.1",
+   "track_name": "Sardegna - Road Track - A",
+   "track_photo": "/site-assets/TrackPhotos/Sardegna - Road Track - A_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/RoadTrackA-CENTER.svg",
+   "laps": 5,
+   "car_class": "Road",
    "status": "live",
-   "begin_date": "2026-11-23 00:00:00",
-   "end_date": "2026-11-29 23:59:59",
+   "begin_date": "2026-11-30 00:00:00",
+   "end_date": "2026-12-06 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
     },
     "race": {
      "start_type": "StartGrid",
-     "consume_fuel": 0,
-     "consume_tire": 0,
+     "consume_fuel": 1,
+     "consume_tire": 1,
      "pit_constraint": 0,
-     "behavior_damage": "Middle",
+     "behavior_damage": "Weak",
      "limit_fuel_capacity": -1,
-     "behavior_slip_stream_type": "Real"
+     "behavior_slip_stream_type": "Simulation"
     },
     "event": {
      "end_date": -1,
@@ -37,16 +37,16 @@
     },
     "track": {
      "hour": 16,
-     "minute": 10
+     "minute": 1
     },
     "penalty": {
      "penalty_level": 1,
      "is_guide_course_off": false
     },
     "regulation": {
-     "tire": "Sport",
+     "tire": "Comfort",
      "compounds": [
-      "Soft"
+      "Medium"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -56,8 +56,8 @@
     }
    },
    "meta_car": {
-    "name": "Gran Turismo Racing Kart 125 Shifter",
-    "image": "/storage/car_thumbnails/car2060.png",
+    "name": "Toyota 2000GT '67",
+    "image": "/storage/car_thumbnails/car604.png",
     "entries": 100
    },
    "car_total": 100,
@@ -65,14 +65,14 @@
   },
   {
    "race_type": "B",
-   "track_name": "Kyoto Driving Park - Yamagiwa",
-   "track_photo": "/site-assets/TrackPhotos/Kyoto Driving Park - Yamagiwa_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/KyotoDrivingPark-Yamagiwa-Center.svg",
-   "laps": 4,
-   "car_class": "Gr.4",
+   "track_name": "SUGO International Racing Course",
+   "track_photo": "/site-assets/TrackPhotos/SportsLandSugo.webp",
+   "track_map": "/site-assets/SvgTrackMaps/SportslandSugo-Center.svg",
+   "laps": 8,
+   "car_class": "Gr.3",
    "status": "live",
-   "begin_date": "2026-11-23 00:00:00",
-   "end_date": "2026-11-29 23:59:59",
+   "begin_date": "2026-11-30 00:00:00",
+   "end_date": "2026-12-06 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -96,8 +96,8 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 17,
-     "minute": 40
+     "hour": 13,
+     "minute": 0
     },
     "penalty": {
      "penalty_level": 1,
@@ -106,7 +106,7 @@
     "regulation": {
      "tire": "Racing",
      "compounds": [
-      "Medium"
+      "Soft"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -116,29 +116,49 @@
     }
    },
    "meta_car": {
-    "name": "Lamborghini Huracán Gr.4",
-    "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 99
+    "name": "Subaru BRZ GT300 '21",
+    "image": "/storage/car_thumbnails/car3474.png",
+    "entries": 53
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Audi TT Cup '16",
-     "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 1
+     "name": "BMW M6 GT3 Sprint Model '16",
+     "image": "/storage/car_thumbnails/car3221.png",
+     "entries": 17
+    },
+    {
+     "name": "BMW M6 GT3 Endurance Model '16",
+     "image": "/storage/car_thumbnails/car3218.png",
+     "entries": 8
+    },
+    {
+     "name": "Nissan GT-R NISMO GT3 '18",
+     "image": "/storage/car_thumbnails/car3450.png",
+     "entries": 4
+    },
+    {
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 3
+    },
+    {
+     "name": "Mercedes-AMG GT3 '20",
+     "image": "/storage/car_thumbnails/car3531.png",
+     "entries": 2
     }
    ]
   },
   {
    "race_type": "C",
-   "track_name": "24 Heures du Mans Racing Circuit",
-   "track_photo": "/site-assets/TrackPhotos/24 Heures du Mans Racing Circuit_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/LeMans-Chicane-Center.svg",
-   "laps": 14,
-   "car_class": "Gr.1",
+   "track_name": "Autodrome Lago Maggiore - Full Course",
+   "track_photo": "/site-assets/TrackPhotos/Autodrome Lago Maggiore - Full Course_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/AutodromeLagoMaggiore-FullCourse-CENTER.svg",
+   "laps": 11,
+   "car_class": "Gr.4",
    "status": "live",
-   "begin_date": "2026-11-23 00:00:00",
-   "end_date": "2026-11-29 23:59:59",
+   "begin_date": "2026-11-30 00:00:00",
+   "end_date": "2026-12-06 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -162,19 +182,17 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 17,
-     "minute": 40
+     "hour": 0,
+     "minute": 0
     },
     "penalty": {
      "penalty_level": 1,
-     "is_guide_course_off": true
+     "is_guide_course_off": false
     },
     "regulation": {
      "tire": "Racing",
      "compounds": [
-      "Medium",
-      "RainIntermediate",
-      "RainHeavyWet"
+      "Soft"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -184,25 +202,35 @@
     }
    },
    "meta_car": {
-    "name": "BMW M Hybrid V8 '25",
-    "image": "/storage/car_thumbnails/car3604.png",
-    "entries": 57
+    "name": "Lamborghini Huracán Gr.4",
+    "image": "/storage/car_thumbnails/car3253.png",
+    "entries": 42
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Porsche 963 '24",
-     "image": "/storage/car_thumbnails/car3607.png",
-     "entries": 34
+     "name": "Audi TT Cup '16",
+     "image": "/storage/car_thumbnails/car3298.png",
+     "entries": 31
     },
     {
-     "name": "Peugeot 9X8 '25",
-     "image": "/storage/car_thumbnails/car3606.png",
-     "entries": 5
+     "name": "Hyundai ELANTRA N TC '24",
+     "image": "/storage/car_thumbnails/car3590.png",
+     "entries": 6
     },
     {
-     "name": "Ferrari 499P '23",
-     "image": "/storage/car_thumbnails/car3605.png",
+     "name": "TOYOTA 86 Gr.4",
+     "image": "/storage/car_thumbnails/car3262.png",
+     "entries": 4
+    },
+    {
+     "name": "MAZDA3 Gr.4",
+     "image": "/storage/car_thumbnails/car3537.png",
+     "entries": 4
+    },
+    {
+     "name": "Volkswagen Scirocco Gr.4",
+     "image": "/storage/car_thumbnails/car3231.png",
      "entries": 4
     }
    ]
