@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-11-30T08:44:38Z",
+ "actualizado": "2026-12-01T02:41:46Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,33 +118,33 @@
    "meta_car": {
     "name": "Subaru BRZ GT300 '21",
     "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 53
+    "entries": 67
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 17
+     "entries": 20
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 8
+     "entries": 4
+    },
+    {
+     "name": "Lexus RC F GT3 '17",
+     "image": "/storage/car_thumbnails/car3340.png",
+     "entries": 2
+    },
+    {
+     "name": "Mazda Atenza Gr.3",
+     "image": "/storage/car_thumbnails/car3237.png",
+     "entries": 2
     },
     {
      "name": "Nissan GT-R NISMO GT3 '18",
      "image": "/storage/car_thumbnails/car3450.png",
-     "entries": 4
-    },
-    {
-     "name": "Volkswagen Beetle Gr.3",
-     "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 3
-    },
-    {
-     "name": "Mercedes-AMG GT3 '20",
-     "image": "/storage/car_thumbnails/car3531.png",
      "entries": 2
     }
    ]
@@ -202,36 +202,21 @@
     }
    },
    "meta_car": {
-    "name": "Lamborghini Huracán Gr.4",
-    "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 42
+    "name": "Audi TT Cup '16",
+    "image": "/storage/car_thumbnails/car3298.png",
+    "entries": 65
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Audi TT Cup '16",
-     "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 31
+     "name": "Lamborghini Huracán Gr.4",
+     "image": "/storage/car_thumbnails/car3253.png",
+     "entries": 34
     },
     {
      "name": "Hyundai ELANTRA N TC '24",
      "image": "/storage/car_thumbnails/car3590.png",
-     "entries": 6
-    },
-    {
-     "name": "TOYOTA 86 Gr.4",
-     "image": "/storage/car_thumbnails/car3262.png",
-     "entries": 4
-    },
-    {
-     "name": "MAZDA3 Gr.4",
-     "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 4
-    },
-    {
-     "name": "Volkswagen Scirocco Gr.4",
-     "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 4
+     "entries": 1
     }
    ]
   }
