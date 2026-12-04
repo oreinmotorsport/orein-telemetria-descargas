@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-02T21:45:07Z",
+ "actualizado": "2026-12-04T01:14:47Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,24 +118,24 @@
    "meta_car": {
     "name": "Subaru BRZ GT300 '21",
     "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 77
+    "entries": 80
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 16
-    },
-    {
-     "name": "BMW M6 GT3 Endurance Model '16",
-     "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 3
+     "entries": 14
     },
     {
      "name": "Lexus RC F GT3 '17",
      "image": "/storage/car_thumbnails/car3340.png",
-     "entries": 2
+     "entries": 3
+    },
+    {
+     "name": "BMW M6 GT3 Endurance Model '16",
+     "image": "/storage/car_thumbnails/car3218.png",
+     "entries": 1
     },
     {
      "name": "Nissan GT-R NISMO GT3 '18",
@@ -204,14 +204,19 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 78
+    "entries": 80
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 22
+     "entries": 19
+    },
+    {
+     "name": "MAZDA3 Gr.4",
+     "image": "/storage/car_thumbnails/car3537.png",
+     "entries": 1
     }
    ]
   }
