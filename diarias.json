@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-04T01:14:47Z",
+ "actualizado": "2026-12-04T13:55:08Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,7 +118,7 @@
    "meta_car": {
     "name": "Subaru BRZ GT300 '21",
     "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 80
+    "entries": 78
    },
    "car_total": 100,
    "other_cars": [
@@ -130,7 +130,7 @@
     {
      "name": "Lexus RC F GT3 '17",
      "image": "/storage/car_thumbnails/car3340.png",
-     "entries": 3
+     "entries": 4
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
@@ -204,14 +204,14 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 80
+    "entries": 82
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 19
+     "entries": 17
     },
     {
      "name": "MAZDA3 Gr.4",
