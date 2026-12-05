@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-04T23:21:42Z",
+ "actualizado": "2026-12-05T08:05:35Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,14 +118,14 @@
    "meta_car": {
     "name": "Subaru BRZ GT300 '21",
     "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 77
+    "entries": 78
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 14
+     "entries": 13
     },
     {
      "name": "Lexus RC F GT3 '17",
