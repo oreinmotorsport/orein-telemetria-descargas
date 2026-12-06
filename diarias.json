@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-06T01:47:40Z",
+ "actualizado": "2026-12-06T13:43:56Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,7 +118,7 @@
    "meta_car": {
     "name": "Subaru BRZ GT300 '21",
     "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 78
+    "entries": 79
    },
    "car_total": 100,
    "other_cars": [
