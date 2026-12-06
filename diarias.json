@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-05T08:05:35Z",
+ "actualizado": "2026-12-06T01:47:40Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -204,14 +204,14 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 82
+    "entries": 83
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 16
+     "entries": 15
     },
     {
      "name": "MAZDA3 Gr.4",
