@@ -59,6 +59,12 @@
    "n": 12,
    "nota": "Ismael",
    "activo": true
+  },
+  "81ad113d7ca3b5835a6136c89c29a8cae09f951178dea1450c8b02d8265d4c24": {
+   "n": 13,
+   "nota": "codigo 8 dic (una semana)",
+   "activo": true,
+   "hasta": "2026-12-15"
   }
  }
 }
