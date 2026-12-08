@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-07T08:37:20Z",
+ "actualizado": "2026-12-08T02:21:00Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -8,7 +8,7 @@
    "track_name": "Daytona Road Course",
    "track_photo": "/site-assets/TrackPhotos/Daytona Road Course_.webp",
    "track_map": "/site-assets/SvgTrackMaps/DaytonaRoadCourse-CENTER.svg",
-   "laps": null,
+   "laps": 4,
    "car_class": "Road",
    "status": "live",
    "begin_date": "2026-12-07 00:00:00",
@@ -68,7 +68,7 @@
    "track_name": "Autodrome Lago Maggiore - Full Course Reverse",
    "track_photo": "/site-assets/TrackPhotos/Autodrome Lago Maggiore - Full Course_.webp",
    "track_map": "/site-assets/SvgTrackMaps/AutodromeLagoMaggiore-FullCourse-Reverse-CENTER.svg",
-   "laps": null,
+   "laps": 4,
    "car_class": "Gr.4",
    "status": "live",
    "begin_date": "2026-12-07 00:00:00",
@@ -118,34 +118,29 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 65
+    "entries": 49
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 16
+     "entries": 33
     },
     {
      "name": "MAZDA3 Gr.4",
      "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 6
-    },
-    {
-     "name": "Hyundai ELANTRA N TC '24",
-     "image": "/storage/car_thumbnails/car3590.png",
-     "entries": 5
+     "entries": 12
     },
     {
      "name": "Volkswagen Scirocco Gr.4",
      "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 4
+     "entries": 3
     },
     {
-     "name": "Mazda Atenza Gr.4",
-     "image": "/storage/car_thumbnails/car3256.png",
-     "entries": 1
+     "name": "Hyundai ELANTRA N TC '24",
+     "image": "/storage/car_thumbnails/car3590.png",
+     "entries": 3
     }
    ]
   },
@@ -154,7 +149,7 @@
    "track_name": "Yas Marina Circuit",
    "track_photo": "/site-assets/TrackPhotos/Yas Marina Circuit_.webp",
    "track_map": "/site-assets/SvgTrackMaps/YasMarinaCircuit-CENTER.svg",
-   "laps": null,
+   "laps": 12,
    "car_class": "Gr.3",
    "status": "live",
    "begin_date": "2026-12-07 00:00:00",
@@ -208,34 +203,34 @@
    "meta_car": {
     "name": "Jaguar F-type Gr.3",
     "image": "/storage/car_thumbnails/car2184.png",
-    "entries": 47
+    "entries": 29
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Toyota GR Supra Racing Concept '18",
-     "image": "/storage/car_thumbnails/car3352.png",
-     "entries": 14
+     "name": "BMW M3 GT '11",
+     "image": "/storage/car_thumbnails/car1904.png",
+     "entries": 16
     },
     {
      "name": "Genesis X GR3",
      "image": "/storage/car_thumbnails/car3502.png",
+     "entries": 12
+    },
+    {
+     "name": "Toyota GR Supra Racing Concept '18",
+     "image": "/storage/car_thumbnails/car3352.png",
+     "entries": 7
+    },
+    {
+     "name": "Hyundai Genesis Gr.3",
+     "image": "/storage/car_thumbnails/car2160.png",
      "entries": 6
     },
     {
      "name": "SUZUKI Vision Gran Turismo (Gr.3 Version)",
      "image": "/storage/car_thumbnails/car3508.png",
-     "entries": 4
-    },
-    {
-     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
-     "image": "/storage/car_thumbnails/car2185.png",
-     "entries": 4
-    },
-    {
-     "name": "Nissan GT-R NISMO GT3 '18",
-     "image": "/storage/car_thumbnails/car3450.png",
-     "entries": 3
+     "entries": 5
     }
    ]
   }
