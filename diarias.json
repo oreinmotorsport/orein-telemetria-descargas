@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-08T15:42:23Z",
+ "actualizado": "2026-12-10T08:55:07Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
    "race_type": "A",
-   "track_name": "Daytona Road Course",
+   "track_name": "Daytona - Road Course",
    "track_photo": "/site-assets/TrackPhotos/Daytona Road Course_.webp",
    "track_map": "/site-assets/SvgTrackMaps/DaytonaRoadCourse-CENTER.svg",
    "laps": 4,
