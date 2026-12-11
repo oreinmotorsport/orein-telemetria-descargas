@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-10T08:55:07Z",
+ "actualizado": "2026-12-11T05:59:12Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -116,116 +116,36 @@
     }
    },
    "meta_car": {
-    "name": "Audi TT Cup '16",
-    "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 48
+    "name": "Lamborghini Huracán Gr.4",
+    "image": "/storage/car_thumbnails/car3253.png",
+    "entries": 46
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Lamborghini Huracán Gr.4",
-     "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 38
+     "name": "Audi TT Cup '16",
+     "image": "/storage/car_thumbnails/car3298.png",
+     "entries": 39
     },
     {
      "name": "MAZDA3 Gr.4",
      "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 11
+     "entries": 12
+    },
+    {
+     "name": "Volkswagen Scirocco Gr.4",
+     "image": "/storage/car_thumbnails/car3231.png",
+     "entries": 1
+    },
+    {
+     "name": "Suzuki Swift Sport KATANA Edition Gr.4",
+     "image": "/storage/car_thumbnails/car3480.png",
+     "entries": 1
     },
     {
      "name": "Hyundai ELANTRA N TC '24",
      "image": "/storage/car_thumbnails/car3590.png",
-     "entries": 3
-    }
-   ]
-  },
-  {
-   "race_type": "C",
-   "track_name": "Yas Marina Circuit",
-   "track_photo": "/site-assets/TrackPhotos/Yas Marina Circuit_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/YasMarinaCircuit-CENTER.svg",
-   "laps": 12,
-   "car_class": "Gr.3",
-   "status": "live",
-   "begin_date": "2026-12-07 00:00:00",
-   "end_date": "2026-12-13 23:59:59",
-   "raw_payload": {
-    "pit": {
-     "refueling_speed": 10
-    },
-    "race": {
-     "start_type": "StartFormationRolling",
-     "consume_fuel": 3,
-     "consume_tire": 4,
-     "pit_constraint": 0,
-     "behavior_damage": "Middle",
-     "limit_fuel_capacity": -1,
-     "behavior_slip_stream_type": "Custom"
-    },
-    "event": {
-     "end_date": -1,
-     "begin_date": -1,
-     "event_title_key": "",
-     "flyer_image_path": "",
-     "registration_key": "",
-     "player_select_type": "FromGarageOrPool",
-     "event_description_key": ""
-    },
-    "track": {
-     "hour": 17,
-     "minute": 29
-    },
-    "penalty": {
-     "penalty_level": 1,
-     "is_guide_course_off": true
-    },
-    "regulation": {
-     "tire": "Racing",
-     "compounds": [
-      "Medium",
-      "Soft"
-     ],
-     "limit_nos": "Prohibitted",
-     "limit_wide_fender": "Prohibitted",
-     "limit_car_settings": false,
-     "required_compounds": [
-      "Medium",
-      "Soft"
-     ],
-     "use_balance_of_power": true
-    }
-   },
-   "meta_car": {
-    "name": "Jaguar F-type Gr.3",
-    "image": "/storage/car_thumbnails/car2184.png",
-    "entries": 26
-   },
-   "car_total": 100,
-   "other_cars": [
-    {
-     "name": "Genesis X GR3",
-     "image": "/storage/car_thumbnails/car3502.png",
-     "entries": 21
-    },
-    {
-     "name": "BMW M3 GT '11",
-     "image": "/storage/car_thumbnails/car1904.png",
-     "entries": 15
-    },
-    {
-     "name": "Hyundai Genesis Gr.3",
-     "image": "/storage/car_thumbnails/car2160.png",
-     "entries": 7
-    },
-    {
-     "name": "SUZUKI Vision Gran Turismo (Gr.3 Version)",
-     "image": "/storage/car_thumbnails/car3508.png",
-     "entries": 5
-    },
-    {
-     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
-     "image": "/storage/car_thumbnails/car2185.png",
-     "entries": 5
+     "entries": 1
     }
    ]
   }
