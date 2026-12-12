@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-11T05:59:12Z",
+ "actualizado": "2026-12-12T01:40:23Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,24 +118,19 @@
    "meta_car": {
     "name": "Lamborghini Huracán Gr.4",
     "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 46
+    "entries": 49
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Audi TT Cup '16",
      "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 39
+     "entries": 37
     },
     {
      "name": "MAZDA3 Gr.4",
      "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 12
-    },
-    {
-     "name": "Volkswagen Scirocco Gr.4",
-     "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 1
+     "entries": 11
     },
     {
      "name": "Suzuki Swift Sport KATANA Edition Gr.4",
@@ -143,9 +138,104 @@
      "entries": 1
     },
     {
+     "name": "Volkswagen Scirocco Gr.4",
+     "image": "/storage/car_thumbnails/car3231.png",
+     "entries": 1
+    },
+    {
      "name": "Hyundai ELANTRA N TC '24",
      "image": "/storage/car_thumbnails/car3590.png",
      "entries": 1
+    }
+   ]
+  },
+  {
+   "race_type": "C",
+   "track_name": "Yas Marina Circuit",
+   "track_photo": "/site-assets/TrackPhotos/Yas Marina Circuit_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/YasMarinaCircuit-CENTER.svg",
+   "laps": 12,
+   "car_class": "Gr.3",
+   "status": "live",
+   "begin_date": "2026-12-07 00:00:00",
+   "end_date": "2026-12-13 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 3,
+     "consume_tire": 4,
+     "pit_constraint": 0,
+     "behavior_damage": "Middle",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromGarageOrPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 17,
+     "minute": 29
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": true
+    },
+    "regulation": {
+     "tire": "Racing",
+     "compounds": [
+      "Medium",
+      "Soft"
+     ],
+     "limit_nos": "Prohibitted",
+     "limit_wide_fender": "Prohibitted",
+     "limit_car_settings": false,
+     "required_compounds": [
+      "Medium",
+      "Soft"
+     ],
+     "use_balance_of_power": true
+    }
+   },
+   "meta_car": {
+    "name": "Hyundai Genesis Gr.3",
+    "image": "/storage/car_thumbnails/car2160.png",
+    "entries": 36
+   },
+   "car_total": 100,
+   "other_cars": [
+    {
+     "name": "HRC Prelude Gr.3",
+     "image": "/storage/car_thumbnails/car3657.png",
+     "entries": 28
+    },
+    {
+     "name": "Genesis X GR3",
+     "image": "/storage/car_thumbnails/car3502.png",
+     "entries": 17
+    },
+    {
+     "name": "Jaguar F-type Gr.3",
+     "image": "/storage/car_thumbnails/car2184.png",
+     "entries": 4
+    },
+    {
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 3
+    },
+    {
+     "name": "BMW M3 GT '11",
+     "image": "/storage/car_thumbnails/car1904.png",
+     "entries": 3
     }
    ]
   }
