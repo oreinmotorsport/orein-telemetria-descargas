@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-12T01:40:23Z",
+ "actualizado": "2026-12-12T19:52:37Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,14 +118,14 @@
    "meta_car": {
     "name": "Lamborghini Huracán Gr.4",
     "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 49
+    "entries": 50
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Audi TT Cup '16",
      "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 37
+     "entries": 36
     },
     {
      "name": "MAZDA3 Gr.4",
@@ -208,19 +208,19 @@
    "meta_car": {
     "name": "Hyundai Genesis Gr.3",
     "image": "/storage/car_thumbnails/car2160.png",
-    "entries": 36
+    "entries": 43
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 28
+     "entries": 29
     },
     {
      "name": "Genesis X GR3",
      "image": "/storage/car_thumbnails/car3502.png",
-     "entries": 17
+     "entries": 13
     },
     {
      "name": "Jaguar F-type Gr.3",
@@ -230,12 +230,12 @@
     {
      "name": "Volkswagen Beetle Gr.3",
      "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 3
+     "entries": 2
     },
     {
      "name": "BMW M3 GT '11",
      "image": "/storage/car_thumbnails/car1904.png",
-     "entries": 3
+     "entries": 2
     }
    ]
   }
