@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-12T19:52:37Z",
+ "actualizado": "2026-12-13T08:45:17Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,14 +118,14 @@
    "meta_car": {
     "name": "Lamborghini Huracán Gr.4",
     "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 50
+    "entries": 48
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Audi TT Cup '16",
      "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 36
+     "entries": 38
     },
     {
      "name": "MAZDA3 Gr.4",
@@ -208,14 +208,14 @@
    "meta_car": {
     "name": "Hyundai Genesis Gr.3",
     "image": "/storage/car_thumbnails/car2160.png",
-    "entries": 43
+    "entries": 45
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 29
+     "entries": 28
     },
     {
      "name": "Genesis X GR3",
@@ -228,13 +228,13 @@
      "entries": 4
     },
     {
-     "name": "Volkswagen Beetle Gr.3",
-     "image": "/storage/car_thumbnails/car3305.png",
+     "name": "BMW M3 GT '11",
+     "image": "/storage/car_thumbnails/car1904.png",
      "entries": 2
     },
     {
-     "name": "BMW M3 GT '11",
-     "image": "/storage/car_thumbnails/car1904.png",
+     "name": "Lexus RC F GT3 '17",
+     "image": "/storage/car_thumbnails/car3340.png",
      "entries": 2
     }
    ]
