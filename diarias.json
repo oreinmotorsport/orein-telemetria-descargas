@@ -1,30 +1,30 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-14T03:52:35Z",
+ "actualizado": "2026-12-14T21:14:28Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
    "race_type": "A",
-   "track_name": "Daytona - Road Course",
-   "track_photo": "/site-assets/TrackPhotos/Daytona Road Course_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/DaytonaRoadCourse-CENTER.svg",
-   "laps": 4,
+   "track_name": "Autumn Ring",
+   "track_photo": "/site-assets/TrackPhotos/AutumnRing.JPG",
+   "track_map": "/site-assets/SvgTrackMaps/AutumnRing-Temp.svg",
+   "laps": 6,
    "car_class": "Road",
    "status": "live",
-   "begin_date": "2026-12-07 00:00:00",
-   "end_date": "2026-12-13 23:59:59",
+   "begin_date": "2026-12-14 00:00:00",
+   "end_date": "2026-12-20 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
     },
     "race": {
-     "start_type": "StartFormationRolling",
+     "start_type": "StartGrid",
      "consume_fuel": 1,
      "consume_tire": 1,
      "pit_constraint": 0,
-     "behavior_damage": "Middle",
+     "behavior_damage": "Weak",
      "limit_fuel_capacity": -1,
-     "behavior_slip_stream_type": "Real"
+     "behavior_slip_stream_type": "Simulation"
     },
     "event": {
      "end_date": -1,
@@ -36,8 +36,8 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 20,
-     "minute": 30
+     "hour": 11,
+     "minute": 23
     },
     "penalty": {
      "penalty_level": 1,
@@ -56,8 +56,8 @@
     }
    },
    "meta_car": {
-    "name": "MAZDA SPIRIT RACING ROADSTER 12R '25",
-    "image": "/storage/car_thumbnails/car3578.png",
+    "name": "BMW M5 '05",
+    "image": "/storage/car_thumbnails/car865.png",
     "entries": 100
    },
    "car_total": 100,
@@ -65,14 +65,14 @@
   },
   {
    "race_type": "B",
-   "track_name": "Autodrome Lago Maggiore - Full Course Reverse",
-   "track_photo": "/site-assets/TrackPhotos/Autodrome Lago Maggiore - Full Course_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/AutodromeLagoMaggiore-FullCourse-Reverse-CENTER.svg",
-   "laps": 4,
-   "car_class": "Gr.4",
+   "track_name": "Brands Hatch - Grand Prix Circuit",
+   "track_photo": "/site-assets/TrackPhotos/Brands Hatch Grand Prix Circuit_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/BrandsHatchGrandPrixCircuit-CENTER.svg",
+   "laps": 6,
+   "car_class": "Gr.3",
    "status": "live",
-   "begin_date": "2026-12-07 00:00:00",
-   "end_date": "2026-12-13 23:59:59",
+   "begin_date": "2026-12-14 00:00:00",
+   "end_date": "2026-12-20 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -96,8 +96,8 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 15,
-     "minute": 23
+     "hour": 16,
+     "minute": 0
     },
     "penalty": {
      "penalty_level": 1,
@@ -106,7 +106,7 @@
     "regulation": {
      "tire": "Racing",
      "compounds": [
-      "Medium"
+      "Hard"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -116,56 +116,56 @@
     }
    },
    "meta_car": {
-    "name": "Lamborghini Huracán Gr.4",
-    "image": "/storage/car_thumbnails/car3253.png",
-    "entries": 48
+    "name": "Subaru BRZ GT300 '21",
+    "image": "/storage/car_thumbnails/car3474.png",
+    "entries": 41
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Audi TT Cup '16",
-     "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 33
+     "name": "HRC Prelude Gr.3",
+     "image": "/storage/car_thumbnails/car3657.png",
+     "entries": 28
     },
     {
-     "name": "MAZDA3 Gr.4",
-     "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 15
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 9
     },
     {
-     "name": "Hyundai ELANTRA N TC '24",
-     "image": "/storage/car_thumbnails/car3590.png",
-     "entries": 2
+     "name": "BMW M6 GT3 Sprint Model '16",
+     "image": "/storage/car_thumbnails/car3221.png",
+     "entries": 6
     },
     {
-     "name": "Suzuki Swift Sport KATANA Edition Gr.4",
-     "image": "/storage/car_thumbnails/car3480.png",
-     "entries": 1
+     "name": "BMW M6 GT3 Endurance Model '16",
+     "image": "/storage/car_thumbnails/car3218.png",
+     "entries": 4
     },
     {
-     "name": "Volkswagen Scirocco Gr.4",
-     "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 1
+     "name": "Porsche 911 GT3 R (992) '22",
+     "image": "/storage/car_thumbnails/car3600.png",
+     "entries": 3
     }
    ]
   },
   {
    "race_type": "C",
-   "track_name": "Yas Marina Circuit",
-   "track_photo": "/site-assets/TrackPhotos/Yas Marina Circuit_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/YasMarinaCircuit-CENTER.svg",
-   "laps": 12,
-   "car_class": "Gr.3",
+   "track_name": "Circuit de Barcelona-Catalunya - GP Layout No Chicane",
+   "track_photo": "/site-assets/TrackPhotos/Circuit de Barcelona-Catalunya GP Layout_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/Catalunya-GP-Layout-NoChicane-Center.svg",
+   "laps": 11,
+   "car_class": "Gr.4",
    "status": "live",
-   "begin_date": "2026-12-07 00:00:00",
-   "end_date": "2026-12-13 23:59:59",
+   "begin_date": "2026-12-14 00:00:00",
+   "end_date": "2026-12-20 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
     },
     "race": {
      "start_type": "StartFormationRolling",
-     "consume_fuel": 3,
+     "consume_fuel": 2,
      "consume_tire": 4,
      "pit_constraint": 0,
      "behavior_damage": "Middle",
@@ -182,12 +182,12 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 17,
-     "minute": 29
+     "hour": 18,
+     "minute": 25
     },
     "penalty": {
      "penalty_level": 1,
-     "is_guide_course_off": true
+     "is_guide_course_off": false
     },
     "regulation": {
      "tire": "Racing",
@@ -206,36 +206,31 @@
     }
    },
    "meta_car": {
-    "name": "Hyundai Genesis Gr.3",
-    "image": "/storage/car_thumbnails/car2160.png",
-    "entries": 47
+    "name": "Audi TT Cup '16",
+    "image": "/storage/car_thumbnails/car3298.png",
+    "entries": 59
    },
-   "car_total": 100,
+   "car_total": 99,
    "other_cars": [
     {
-     "name": "HRC Prelude Gr.3",
-     "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 26
+     "name": "Lamborghini Huracán Gr.4",
+     "image": "/storage/car_thumbnails/car3253.png",
+     "entries": 37
     },
     {
-     "name": "Genesis X GR3",
-     "image": "/storage/car_thumbnails/car3502.png",
-     "entries": 13
+     "name": "Volkswagen Scirocco Gr.4",
+     "image": "/storage/car_thumbnails/car3231.png",
+     "entries": 1
     },
     {
-     "name": "Jaguar F-type Gr.3",
-     "image": "/storage/car_thumbnails/car2184.png",
-     "entries": 4
+     "name": "Toyota GR Supra Race Car '19",
+     "image": "/storage/car_thumbnails/car3399.png",
+     "entries": 1
     },
     {
-     "name": "BMW M3 GT '11",
-     "image": "/storage/car_thumbnails/car1904.png",
-     "entries": 2
-    },
-    {
-     "name": "Lexus RC F GT3 '17",
-     "image": "/storage/car_thumbnails/car3340.png",
-     "entries": 2
+     "name": "MAZDA3 Gr.4",
+     "image": "/storage/car_thumbnails/car3537.png",
+     "entries": 1
     }
    ]
   }
