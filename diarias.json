@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-13T08:45:17Z",
+ "actualizado": "2026-12-14T03:52:35Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -125,12 +125,17 @@
     {
      "name": "Audi TT Cup '16",
      "image": "/storage/car_thumbnails/car3298.png",
-     "entries": 38
+     "entries": 33
     },
     {
      "name": "MAZDA3 Gr.4",
      "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 11
+     "entries": 15
+    },
+    {
+     "name": "Hyundai ELANTRA N TC '24",
+     "image": "/storage/car_thumbnails/car3590.png",
+     "entries": 2
     },
     {
      "name": "Suzuki Swift Sport KATANA Edition Gr.4",
@@ -140,11 +145,6 @@
     {
      "name": "Volkswagen Scirocco Gr.4",
      "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 1
-    },
-    {
-     "name": "Hyundai ELANTRA N TC '24",
-     "image": "/storage/car_thumbnails/car3590.png",
      "entries": 1
     }
    ]
@@ -208,14 +208,14 @@
    "meta_car": {
     "name": "Hyundai Genesis Gr.3",
     "image": "/storage/car_thumbnails/car2160.png",
-    "entries": 45
+    "entries": 47
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 28
+     "entries": 26
     },
     {
      "name": "Genesis X GR3",
