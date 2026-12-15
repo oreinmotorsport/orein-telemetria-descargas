@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-14T21:14:28Z",
+ "actualizado": "2026-12-15T19:40:42Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -116,21 +116,21 @@
     }
    },
    "meta_car": {
-    "name": "Subaru BRZ GT300 '21",
-    "image": "/storage/car_thumbnails/car3474.png",
-    "entries": 41
+    "name": "HRC Prelude Gr.3",
+    "image": "/storage/car_thumbnails/car3657.png",
+    "entries": 42
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "HRC Prelude Gr.3",
-     "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 28
+     "name": "Subaru BRZ GT300 '21",
+     "image": "/storage/car_thumbnails/car3474.png",
+     "entries": 30
     },
     {
      "name": "Volkswagen Beetle Gr.3",
      "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 9
+     "entries": 8
     },
     {
      "name": "BMW M6 GT3 Sprint Model '16",
@@ -140,11 +140,11 @@
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 4
+     "entries": 3
     },
     {
-     "name": "Porsche 911 GT3 R (992) '22",
-     "image": "/storage/car_thumbnails/car3600.png",
+     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+     "image": "/storage/car_thumbnails/car2185.png",
      "entries": 3
     }
    ]
@@ -208,29 +208,14 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 59
+    "entries": 80
    },
-   "car_total": 99,
+   "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 37
-    },
-    {
-     "name": "Volkswagen Scirocco Gr.4",
-     "image": "/storage/car_thumbnails/car3231.png",
-     "entries": 1
-    },
-    {
-     "name": "Toyota GR Supra Race Car '19",
-     "image": "/storage/car_thumbnails/car3399.png",
-     "entries": 1
-    },
-    {
-     "name": "MAZDA3 Gr.4",
-     "image": "/storage/car_thumbnails/car3537.png",
-     "entries": 1
+     "entries": 20
     }
    ]
   }
