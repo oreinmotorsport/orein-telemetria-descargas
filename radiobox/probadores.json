@@ -1,7 +1,7 @@
 {
  "activa": true,
  "dias": 30,
- "hasta": "2026-12-15",
+ "hasta": "2026-12-31",
  "mensaje_fin": "La prueba de Radio Box ha terminado. ¡Muchas gracias por probarla!",
  "registro": "https://script.google.com/macros/s/AKfycbzYZ8Os-3e4FfV69iu2ViK3mUI6mzHUTHGLSJ-mcskeEVDEToszfDRSCrMoxaFRhIs7/exec",
  "probadores": {
@@ -62,9 +62,9 @@
   },
   "81ad113d7ca3b5835a6136c89c29a8cae09f951178dea1450c8b02d8265d4c24": {
    "n": 13,
-   "nota": "codigo 8 dic (una semana)",
+   "nota": "codigo 8 dic (ampliado hasta el 31 dic)",
    "activo": true,
-   "hasta": "2026-12-15"
+   "hasta": "2026-12-31"
   }
  }
 }
