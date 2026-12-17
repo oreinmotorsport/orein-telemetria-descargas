@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-16T21:15:14Z",
+ "actualizado": "2026-12-17T06:11:10Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,24 +118,24 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 44
+    "entries": 42
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Subaru BRZ GT300 '21",
      "image": "/storage/car_thumbnails/car3474.png",
-     "entries": 23
+     "entries": 22
     },
     {
      "name": "Volkswagen Beetle Gr.3",
      "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 11
+     "entries": 13
     },
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 11
+     "entries": 12
     },
     {
      "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
@@ -208,14 +208,14 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 87
+    "entries": 88
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 13
+     "entries": 12
     }
    ]
   }
