@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-18T20:38:41Z",
+ "actualizado": "2026-12-19T05:29:22Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,24 +118,24 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 34
+    "entries": 36
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Volkswagen Beetle Gr.3",
      "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 27
+     "entries": 28
     },
     {
      "name": "Subaru BRZ GT300 '21",
      "image": "/storage/car_thumbnails/car3474.png",
-     "entries": 16
+     "entries": 14
     },
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 14
+     "entries": 13
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
