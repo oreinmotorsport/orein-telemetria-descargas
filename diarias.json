@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-19T19:54:11Z",
+ "actualizado": "2026-12-19T23:12:19Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,7 +118,7 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 34
+    "entries": 35
    },
    "car_total": 100,
    "other_cars": [
@@ -130,7 +130,7 @@
     {
      "name": "Subaru BRZ GT300 '21",
      "image": "/storage/car_thumbnails/car3474.png",
-     "entries": 15
+     "entries": 14
     },
     {
      "name": "BMW M6 GT3 Sprint Model '16",
@@ -208,14 +208,14 @@
    "meta_car": {
     "name": "Audi TT Cup '16",
     "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 93
+    "entries": 92
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Lamborghini Huracán Gr.4",
      "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 7
+     "entries": 8
     }
    ]
   }
