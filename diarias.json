@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-19T23:12:19Z",
+ "actualizado": "2026-12-20T05:21:06Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -140,11 +140,11 @@
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 4
+     "entries": 3
     },
     {
-     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
-     "image": "/storage/car_thumbnails/car2185.png",
+     "name": "Toyota FT-1 Vision Gran Turismo (Gr.3)",
+     "image": "/storage/car_thumbnails/car2187.png",
      "entries": 1
     }
    ]
