@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-20T20:11:41Z",
+ "actualizado": "2026-12-20T23:42:49Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -118,14 +118,14 @@
    "meta_car": {
     "name": "Volkswagen Beetle Gr.3",
     "image": "/storage/car_thumbnails/car3305.png",
-    "entries": 36
+    "entries": 37
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 36
+     "entries": 35
     },
     {
      "name": "BMW M6 GT3 Sprint Model '16",
