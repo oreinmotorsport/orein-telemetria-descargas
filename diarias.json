@@ -1,18 +1,18 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-20T23:42:49Z",
+ "actualizado": "2026-12-21T17:59:45Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
    "race_type": "A",
-   "track_name": "Autumn Ring",
-   "track_photo": "/site-assets/TrackPhotos/AutumnRing.JPG",
-   "track_map": "/site-assets/SvgTrackMaps/AutumnRing-Temp.svg",
-   "laps": 6,
+   "track_name": "SUGO International Racing Course",
+   "track_photo": "/site-assets/TrackPhotos/SportsLandSugo.webp",
+   "track_map": "/site-assets/SvgTrackMaps/SportslandSugo-Center.svg",
+   "laps": 4,
    "car_class": "Road",
    "status": "live",
-   "begin_date": "2026-12-14 00:00:00",
-   "end_date": "2026-12-20 23:59:59",
+   "begin_date": "2026-12-21 00:00:00",
+   "end_date": "2026-12-27 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -22,7 +22,7 @@
      "consume_fuel": 1,
      "consume_tire": 1,
      "pit_constraint": 0,
-     "behavior_damage": "Weak",
+     "behavior_damage": "Middle",
      "limit_fuel_capacity": -1,
      "behavior_slip_stream_type": "Simulation"
     },
@@ -36,17 +36,17 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 11,
-     "minute": 23
+     "hour": 20,
+     "minute": 30
     },
     "penalty": {
      "penalty_level": 1,
      "is_guide_course_off": false
     },
     "regulation": {
-     "tire": "Sport",
+     "tire": "Comfort",
      "compounds": [
-      "Hard"
+      "Soft"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -56,8 +56,8 @@
     }
    },
    "meta_car": {
-    "name": "BMW M5 '05",
-    "image": "/storage/car_thumbnails/car865.png",
+    "name": "Toyota Prius Z Plug-in Hybrid '23",
+    "image": "/storage/car_thumbnails/car3659.png",
     "entries": 100
    },
    "car_total": 100,
@@ -65,14 +65,14 @@
   },
   {
    "race_type": "B",
-   "track_name": "Brands Hatch - Grand Prix Circuit",
-   "track_photo": "/site-assets/TrackPhotos/Brands Hatch Grand Prix Circuit_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/BrandsHatchGrandPrixCircuit-CENTER.svg",
-   "laps": 6,
-   "car_class": "Gr.3",
+   "track_name": "Red Bull Ring",
+   "track_photo": "/site-assets/TrackPhotos/Red Bull Ring_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/RBR-LONG-CENTER.svg",
+   "laps": 5,
+   "car_class": "Gr.4",
    "status": "live",
-   "begin_date": "2026-12-14 00:00:00",
-   "end_date": "2026-12-20 23:59:59",
+   "begin_date": "2026-12-21 00:00:00",
+   "end_date": "2026-12-27 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -82,6 +82,92 @@
      "consume_fuel": 1,
      "consume_tire": 1,
      "pit_constraint": 0,
+     "behavior_damage": "Middle",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromGarageOrPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 12,
+     "minute": 55
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": false
+    },
+    "regulation": {
+     "tire": "Racing",
+     "compounds": [
+      "Medium"
+     ],
+     "limit_nos": "Prohibitted",
+     "limit_wide_fender": "Prohibitted",
+     "limit_car_settings": false,
+     "required_compounds": [],
+     "use_balance_of_power": true
+    }
+   },
+   "meta_car": {
+    "name": "Mazda Atenza Gr.4",
+    "image": "/storage/car_thumbnails/car3256.png",
+    "entries": 91
+   },
+   "car_total": 100,
+   "other_cars": [
+    {
+     "name": "Nissan GT-R Gr.4",
+     "image": "/storage/car_thumbnails/car2161.png",
+     "entries": 3
+    },
+    {
+     "name": "Alfa Romeo 155 2.5 V6 TI '93",
+     "image": "/storage/car_thumbnails/car365.png",
+     "entries": 3
+    },
+    {
+     "name": "Lamborghini Huracán Gr.4",
+     "image": "/storage/car_thumbnails/car3253.png",
+     "entries": 1
+    },
+    {
+     "name": "Honda NSX Gr.4",
+     "image": "/storage/car_thumbnails/car3251.png",
+     "entries": 1
+    },
+    {
+     "name": "Mitsubishi Lancer Evolution Final Edition Gr.4",
+     "image": "/storage/car_thumbnails/car3258.png",
+     "entries": 1
+    }
+   ]
+  },
+  {
+   "race_type": "C",
+   "track_name": "Autumn Ring - West",
+   "track_photo": "/site-assets/TrackPhotos/AutumnRing.JPG",
+   "track_map": "/site-assets/SvgTrackMaps/AutumnRing-Temp.svg",
+   "laps": 8,
+   "car_class": "Gr.3",
+   "status": "live",
+   "begin_date": "2026-12-21 00:00:00",
+   "end_date": "2026-12-27 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 2,
+     "consume_tire": 4,
+     "pit_constraint": 1,
      "behavior_damage": "Middle",
      "limit_fuel_capacity": -1,
      "behavior_slip_stream_type": "Custom"
@@ -97,7 +183,7 @@
     },
     "track": {
      "hour": 16,
-     "minute": 0
+     "minute": 39
     },
     "penalty": {
      "penalty_level": 1,
@@ -106,7 +192,7 @@
     "regulation": {
      "tire": "Racing",
      "compounds": [
-      "Hard"
+      "Soft"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -116,106 +202,36 @@
     }
    },
    "meta_car": {
-    "name": "Volkswagen Beetle Gr.3",
-    "image": "/storage/car_thumbnails/car3305.png",
-    "entries": 37
+    "name": "HRC Prelude Gr.3",
+    "image": "/storage/car_thumbnails/car3657.png",
+    "entries": 67
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "HRC Prelude Gr.3",
-     "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 35
-    },
-    {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 12
-    },
-    {
-     "name": "Subaru BRZ GT300 '21",
-     "image": "/storage/car_thumbnails/car3474.png",
-     "entries": 10
+     "entries": 14
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
+     "entries": 6
+    },
+    {
+     "name": "SUZUKI Vision Gran Turismo (Gr.3 Version)",
+     "image": "/storage/car_thumbnails/car3508.png",
+     "entries": 4
+    },
+    {
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 4
+    },
+    {
+     "name": "Nissan GT-R NISMO GT3 '18",
+     "image": "/storage/car_thumbnails/car3450.png",
      "entries": 3
-    },
-    {
-     "name": "Toyota FT-1 Vision Gran Turismo (Gr.3)",
-     "image": "/storage/car_thumbnails/car2187.png",
-     "entries": 1
-    }
-   ]
-  },
-  {
-   "race_type": "C",
-   "track_name": "Circuit de Barcelona-Catalunya - GP Layout No Chicane",
-   "track_photo": "/site-assets/TrackPhotos/Circuit de Barcelona-Catalunya GP Layout_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/Catalunya-GP-Layout-NoChicane-Center.svg",
-   "laps": 11,
-   "car_class": "Gr.4",
-   "status": "live",
-   "begin_date": "2026-12-14 00:00:00",
-   "end_date": "2026-12-20 23:59:59",
-   "raw_payload": {
-    "pit": {
-     "refueling_speed": 10
-    },
-    "race": {
-     "start_type": "StartFormationRolling",
-     "consume_fuel": 2,
-     "consume_tire": 4,
-     "pit_constraint": 0,
-     "behavior_damage": "Middle",
-     "limit_fuel_capacity": -1,
-     "behavior_slip_stream_type": "Custom"
-    },
-    "event": {
-     "end_date": -1,
-     "begin_date": -1,
-     "event_title_key": "",
-     "flyer_image_path": "",
-     "registration_key": "",
-     "player_select_type": "FromGarageOrPool",
-     "event_description_key": ""
-    },
-    "track": {
-     "hour": 18,
-     "minute": 25
-    },
-    "penalty": {
-     "penalty_level": 1,
-     "is_guide_course_off": false
-    },
-    "regulation": {
-     "tire": "Racing",
-     "compounds": [
-      "Medium",
-      "Soft"
-     ],
-     "limit_nos": "Prohibitted",
-     "limit_wide_fender": "Prohibitted",
-     "limit_car_settings": false,
-     "required_compounds": [
-      "Medium",
-      "Soft"
-     ],
-     "use_balance_of_power": true
-    }
-   },
-   "meta_car": {
-    "name": "Audi TT Cup '16",
-    "image": "/storage/car_thumbnails/car3298.png",
-    "entries": 92
-   },
-   "car_total": 100,
-   "other_cars": [
-    {
-     "name": "Lamborghini Huracán Gr.4",
-     "image": "/storage/car_thumbnails/car3253.png",
-     "entries": 8
     }
    ]
   }
