@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-24T00:31:00Z",
+ "actualizado": "2026-12-24T11:44:29Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -189,7 +189,7 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 60
+    "entries": 59
    },
    "car_total": 100,
    "other_cars": [
@@ -214,9 +214,9 @@
      "entries": 2
     },
     {
-     "name": "Lexus RC F GT3 '17",
-     "image": "/storage/car_thumbnails/car3340.png",
-     "entries": 1
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 2
     }
    ]
   }
