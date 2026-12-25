@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-25T00:24:16Z",
+ "actualizado": "2026-12-25T11:39:41Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -184,7 +184,7 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 52
+    "entries": 51
    },
    "car_total": 100,
    "other_cars": [
