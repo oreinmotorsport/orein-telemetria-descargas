@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-26T06:17:34Z",
+ "actualizado": "2026-12-26T14:59:39Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -184,24 +184,24 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 49
+    "entries": 48
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "BMW M6 GT3 Sprint Model '16",
      "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 27
+     "entries": 26
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 13
+     "entries": 15
     },
     {
      "name": "Nissan GT-R NISMO GT3 '18",
      "image": "/storage/car_thumbnails/car3450.png",
-     "entries": 3
+     "entries": 4
     },
     {
      "name": "Lexus RC F GT3 '17",
