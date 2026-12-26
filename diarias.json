@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-26T00:18:12Z",
+ "actualizado": "2026-12-26T06:17:34Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -184,7 +184,7 @@
    "meta_car": {
     "name": "HRC Prelude Gr.3",
     "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 50
+    "entries": 49
    },
    "car_total": 100,
    "other_cars": [
@@ -209,8 +209,8 @@
      "entries": 2
     },
     {
-     "name": "Volkswagen Beetle Gr.3",
-     "image": "/storage/car_thumbnails/car3305.png",
+     "name": "SUZUKI Vision Gran Turismo (Gr.3 Version)",
+     "image": "/storage/car_thumbnails/car3508.png",
      "entries": 2
     }
    ]
