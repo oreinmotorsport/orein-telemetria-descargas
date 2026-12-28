@@ -1,78 +1,18 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-28T07:00:16Z",
+ "actualizado": "2026-12-28T19:15:08Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
    "race_type": "A",
-   "track_name": "SUGO International Racing Course",
-   "track_photo": "/site-assets/TrackPhotos/SportsLandSugo.webp",
-   "track_map": "/site-assets/SvgTrackMaps/SportslandSugo-Center.svg",
+   "track_name": "Mount Panorama Motor Racing Circuit",
+   "track_photo": "/site-assets/TrackPhotos/Mount Panorama Motor Racing Circuit_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/MountPanoramaMotorRacingCircuit-Center.svg",
    "laps": 4,
-   "car_class": "Road",
-   "status": "live",
-   "begin_date": "2026-12-21 00:00:00",
-   "end_date": "2026-12-27 23:59:59",
-   "raw_payload": {
-    "pit": {
-     "refueling_speed": 10
-    },
-    "race": {
-     "start_type": "StartGrid",
-     "consume_fuel": 1,
-     "consume_tire": 1,
-     "pit_constraint": 0,
-     "behavior_damage": "Middle",
-     "limit_fuel_capacity": -1,
-     "behavior_slip_stream_type": "Simulation"
-    },
-    "event": {
-     "end_date": -1,
-     "begin_date": -1,
-     "event_title_key": "",
-     "flyer_image_path": "",
-     "registration_key": "",
-     "player_select_type": "FromGarageOrPool",
-     "event_description_key": ""
-    },
-    "track": {
-     "hour": 20,
-     "minute": 30
-    },
-    "penalty": {
-     "penalty_level": 1,
-     "is_guide_course_off": false
-    },
-    "regulation": {
-     "tire": "Comfort",
-     "compounds": [
-      "Soft"
-     ],
-     "limit_nos": "Prohibitted",
-     "limit_wide_fender": "Prohibitted",
-     "limit_car_settings": true,
-     "required_compounds": [],
-     "use_balance_of_power": true
-    }
-   },
-   "meta_car": {
-    "name": "Toyota Prius Z Plug-in Hybrid '23",
-    "image": "/storage/car_thumbnails/car3659.png",
-    "entries": 100
-   },
-   "car_total": 100,
-   "other_cars": []
-  },
-  {
-   "race_type": "B",
-   "track_name": "Red Bull Ring",
-   "track_photo": "/site-assets/TrackPhotos/Red Bull Ring_.webp",
-   "track_map": "/site-assets/SvgTrackMaps/RBR-LONG-CENTER.svg",
-   "laps": 5,
    "car_class": "Gr.4",
    "status": "live",
-   "begin_date": "2026-12-21 00:00:00",
-   "end_date": "2026-12-27 23:59:59",
+   "begin_date": "2026-12-28 00:00:00",
+   "end_date": "2027-01-03 23:59:59",
    "raw_payload": {
     "pit": {
      "refueling_speed": 10
@@ -96,8 +36,8 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 12,
-     "minute": 55
+     "hour": 15,
+     "minute": 0
     },
     "penalty": {
      "penalty_level": 1,
@@ -118,30 +58,313 @@
    "meta_car": {
     "name": "Mazda Atenza Gr.4",
     "image": "/storage/car_thumbnails/car3256.png",
-    "entries": 99
+    "entries": 73
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Nissan GT-R Gr.4",
      "image": "/storage/car_thumbnails/car2161.png",
-     "entries": 1
+     "entries": 21
+    },
+    {
+     "name": "Dodge Viper Gr.4",
+     "image": "/storage/car_thumbnails/car3249.png",
+     "entries": 6
+    }
+   ]
+  },
+  {
+   "race_type": "A",
+   "track_name": "Special Stage Route X",
+   "track_photo": "/site-assets/TrackPhotos/Special Stage Route X_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/RouteX-Center.svg",
+   "laps": null,
+   "car_class": null,
+   "status": "live",
+   "begin_date": "2027-01-04 00:00:00",
+   "end_date": "2027-01-10 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 1,
+     "consume_tire": 1,
+     "pit_constraint": 0,
+     "behavior_damage": "Weak",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 15,
+     "minute": 39
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": false
+    },
+    "regulation": {
+     "tire": "Sport",
+     "compounds": [
+      "Soft"
+     ],
+     "limit_nos": "NoLimit",
+     "limit_wide_fender": "NoLimit",
+     "limit_car_settings": false,
+     "required_compounds": [],
+     "use_balance_of_power": false
+    }
+   },
+   "meta_car": null,
+   "car_total": 0,
+   "other_cars": []
+  },
+  {
+   "race_type": "B",
+   "track_name": "WeatherTech Raceway Laguna Seca",
+   "track_photo": "/site-assets/TrackPhotos/WeatherTech Raceway Laguna Seca_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/LegunaSeca-CENTER.svg",
+   "laps": 6,
+   "car_class": "Gr.3",
+   "status": "live",
+   "begin_date": "2026-12-28 00:00:00",
+   "end_date": "2027-01-03 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 1,
+     "consume_tire": 1,
+     "pit_constraint": 0,
+     "behavior_damage": "Middle",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromGarageOrPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 16,
+     "minute": 0
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": false
+    },
+    "regulation": {
+     "tire": "Racing",
+     "compounds": [
+      "Medium"
+     ],
+     "limit_nos": "Prohibitted",
+     "limit_wide_fender": "Prohibitted",
+     "limit_car_settings": false,
+     "required_compounds": [],
+     "use_balance_of_power": true
+    }
+   },
+   "meta_car": {
+    "name": "BMW M6 GT3 Sprint Model '16",
+    "image": "/storage/car_thumbnails/car3221.png",
+    "entries": 55
+   },
+   "car_total": 100,
+   "other_cars": [
+    {
+     "name": "HRC Prelude Gr.3",
+     "image": "/storage/car_thumbnails/car3657.png",
+     "entries": 20
+    },
+    {
+     "name": "BMW M6 GT3 Endurance Model '16",
+     "image": "/storage/car_thumbnails/car3218.png",
+     "entries": 12
+    },
+    {
+     "name": "Volkswagen Beetle Gr.3",
+     "image": "/storage/car_thumbnails/car3305.png",
+     "entries": 4
+    },
+    {
+     "name": "Subaru BRZ GT300 '21",
+     "image": "/storage/car_thumbnails/car3474.png",
+     "entries": 3
+    },
+    {
+     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+     "image": "/storage/car_thumbnails/car2185.png",
+     "entries": 2
+    }
+   ]
+  },
+  {
+   "race_type": "B",
+   "track_name": "Grand Valley - Highway 1 Reverse",
+   "track_photo": "/site-assets/TrackPhotos/Grand Valley - Highway 1_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/GrandValleyHighway1-Reverse-CENTER.svg",
+   "laps": null,
+   "car_class": null,
+   "status": "live",
+   "begin_date": "2027-01-04 00:00:00",
+   "end_date": "2027-01-10 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 1,
+     "consume_tire": 1,
+     "pit_constraint": 0,
+     "behavior_damage": "Middle",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromGarageOrPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 14,
+     "minute": 55
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": false
+    },
+    "regulation": {
+     "tire": "Racing",
+     "compounds": [
+      "Hard"
+     ],
+     "limit_nos": "Prohibitted",
+     "limit_wide_fender": "Prohibitted",
+     "limit_car_settings": false,
+     "required_compounds": [],
+     "use_balance_of_power": true
+    }
+   },
+   "meta_car": null,
+   "car_total": 0,
+   "other_cars": []
+  },
+  {
+   "race_type": "C",
+   "track_name": "Dragon Trail - Seaside",
+   "track_photo": "/site-assets/TrackPhotos/Dragon Trail - Seaside_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/DragonTrail-Seaside-CENTER.svg",
+   "laps": 14,
+   "car_class": "Gr.2",
+   "status": "live",
+   "begin_date": "2026-12-28 00:00:00",
+   "end_date": "2027-01-03 23:59:59",
+   "raw_payload": {
+    "pit": {
+     "refueling_speed": 10
+    },
+    "race": {
+     "start_type": "StartFormationRolling",
+     "consume_fuel": 3,
+     "consume_tire": 6,
+     "pit_constraint": 0,
+     "behavior_damage": "Middle",
+     "limit_fuel_capacity": -1,
+     "behavior_slip_stream_type": "Custom"
+    },
+    "event": {
+     "end_date": -1,
+     "begin_date": -1,
+     "event_title_key": "",
+     "flyer_image_path": "",
+     "registration_key": "",
+     "player_select_type": "FromGarageOrPool",
+     "event_description_key": ""
+    },
+    "track": {
+     "hour": 18,
+     "minute": 0
+    },
+    "penalty": {
+     "penalty_level": 1,
+     "is_guide_course_off": false
+    },
+    "regulation": {
+     "tire": "Racing",
+     "compounds": [
+      "Hard",
+      "Medium"
+     ],
+     "limit_nos": "Prohibitted",
+     "limit_wide_fender": "Prohibitted",
+     "limit_car_settings": false,
+     "required_compounds": [
+      "Hard",
+      "Medium"
+     ],
+     "use_balance_of_power": true
+    }
+   },
+   "meta_car": {
+    "name": "Honda NSX CONCEPT-GT '16",
+    "image": "/storage/car_thumbnails/car3348.png",
+    "entries": 73
+   },
+   "car_total": 100,
+   "other_cars": [
+    {
+     "name": "Nissan GT-R NISMO GT500 '16",
+     "image": "/storage/car_thumbnails/car3350.png",
+     "entries": 21
+    },
+    {
+     "name": "Lexus RC F GT500 '16",
+     "image": "/storage/car_thumbnails/car3349.png",
+     "entries": 3
+    },
+    {
+     "name": "Audi RS 5 Turbo DTM '19",
+     "image": "/storage/car_thumbnails/car3523.png",
+     "entries": 3
     }
    ]
   },
   {
    "race_type": "C",
-   "track_name": "Autumn Ring - West",
-   "track_photo": "/site-assets/TrackPhotos/AutumnRing.JPG",
-   "track_map": "/site-assets/SvgTrackMaps/AutumnRing-Temp.svg",
-   "laps": 8,
-   "car_class": "Gr.3",
+   "track_name": "Circuit de Spa-Francorchamps",
+   "track_photo": "/site-assets/TrackPhotos/Circuit de Spa-Francorchamps_.webp",
+   "track_map": "/site-assets/SvgTrackMaps/CircuitDeSpa-Francorchamps-CENTER.svg",
+   "laps": null,
+   "car_class": null,
    "status": "live",
-   "begin_date": "2026-12-21 00:00:00",
-   "end_date": "2026-12-27 23:59:59",
+   "begin_date": "2027-01-04 00:00:00",
+   "end_date": "2027-01-10 23:59:59",
    "raw_payload": {
     "pit": {
-     "refueling_speed": 10
+     "refueling_speed": 7
     },
     "race": {
      "start_type": "StartFormationRolling",
@@ -162,8 +385,8 @@
      "event_description_key": ""
     },
     "track": {
-     "hour": 16,
-     "minute": 39
+     "hour": 19,
+     "minute": 26
     },
     "penalty": {
      "penalty_level": 1,
@@ -172,7 +395,9 @@
     "regulation": {
      "tire": "Racing",
      "compounds": [
-      "Soft"
+      "Medium",
+      "RainIntermediate",
+      "RainHeavyWet"
      ],
      "limit_nos": "Prohibitted",
      "limit_wide_fender": "Prohibitted",
@@ -181,39 +406,9 @@
      "use_balance_of_power": true
     }
    },
-   "meta_car": {
-    "name": "HRC Prelude Gr.3",
-    "image": "/storage/car_thumbnails/car3657.png",
-    "entries": 43
-   },
-   "car_total": 100,
-   "other_cars": [
-    {
-     "name": "BMW M6 GT3 Sprint Model '16",
-     "image": "/storage/car_thumbnails/car3221.png",
-     "entries": 30
-    },
-    {
-     "name": "BMW M6 GT3 Endurance Model '16",
-     "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 17
-    },
-    {
-     "name": "Nissan GT-R NISMO GT3 '18",
-     "image": "/storage/car_thumbnails/car3450.png",
-     "entries": 4
-    },
-    {
-     "name": "Volkswagen Beetle Gr.3",
-     "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 3
-    },
-    {
-     "name": "Lexus RC F GT3 '17",
-     "image": "/storage/car_thumbnails/car3340.png",
-     "entries": 2
-    }
-   ]
+   "meta_car": null,
+   "car_total": 0,
+   "other_cars": []
   }
  ]
 }
