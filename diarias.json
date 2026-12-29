@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-29T03:04:04Z",
+ "actualizado": "2026-12-29T12:50:35Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -58,19 +58,19 @@
    "meta_car": {
     "name": "Mazda Atenza Gr.4",
     "image": "/storage/car_thumbnails/car3256.png",
-    "entries": 82
+    "entries": 86
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Nissan GT-R Gr.4",
      "image": "/storage/car_thumbnails/car2161.png",
-     "entries": 12
+     "entries": 10
     },
     {
      "name": "Dodge Viper Gr.4",
      "image": "/storage/car_thumbnails/car3249.png",
-     "entries": 5
+     "entries": 3
     },
     {
      "name": "Alfa Romeo 155 2.5 V6 TI '93",
@@ -190,24 +190,24 @@
    "meta_car": {
     "name": "BMW M6 GT3 Sprint Model '16",
     "image": "/storage/car_thumbnails/car3221.png",
-    "entries": 61
+    "entries": 58
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 14
+     "entries": 17
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 13
+     "entries": 10
     },
     {
      "name": "Volkswagen Beetle Gr.3",
      "image": "/storage/car_thumbnails/car3305.png",
-     "entries": 4
+     "entries": 5
     },
     {
      "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
@@ -215,8 +215,8 @@
      "entries": 3
     },
     {
-     "name": "Lexus RC F GT3 '17",
-     "image": "/storage/car_thumbnails/car3340.png",
+     "name": "Subaru BRZ GT300 '21",
+     "image": "/storage/car_thumbnails/car3474.png",
      "entries": 2
     }
    ]
