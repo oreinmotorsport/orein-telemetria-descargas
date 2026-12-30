@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-30T17:17:48Z",
+ "actualizado": "2026-12-30T22:15:02Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -185,19 +185,19 @@
    "meta_car": {
     "name": "BMW M6 GT3 Sprint Model '16",
     "image": "/storage/car_thumbnails/car3221.png",
-    "entries": 57
+    "entries": 58
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 20
+     "entries": 17
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 9
+     "entries": 11
     },
     {
      "name": "Volkswagen Beetle Gr.3",
@@ -207,7 +207,7 @@
     {
      "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
      "image": "/storage/car_thumbnails/car2185.png",
-     "entries": 3
+     "entries": 4
     },
     {
      "name": "Lexus RC F GT3 '17",
