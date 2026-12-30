@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-30T06:53:06Z",
+ "actualizado": "2026-12-30T17:17:48Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -58,19 +58,19 @@
    "meta_car": {
     "name": "Mazda Atenza Gr.4",
     "image": "/storage/car_thumbnails/car3256.png",
-    "entries": 90
+    "entries": 92
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Nissan GT-R Gr.4",
      "image": "/storage/car_thumbnails/car2161.png",
-     "entries": 7
+     "entries": 6
     },
     {
      "name": "Dodge Viper Gr.4",
      "image": "/storage/car_thumbnails/car3249.png",
-     "entries": 3
+     "entries": 2
     }
    ]
   },
@@ -207,11 +207,11 @@
     {
      "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
      "image": "/storage/car_thumbnails/car2185.png",
-     "entries": 2
+     "entries": 3
     },
     {
-     "name": "Subaru WRX Gr.3",
-     "image": "/storage/car_thumbnails/car2186.png",
+     "name": "Lexus RC F GT3 '17",
+     "image": "/storage/car_thumbnails/car3340.png",
      "entries": 1
     }
    ]
@@ -341,13 +341,13 @@
      "entries": 21
     },
     {
-     "name": "Lexus RC F GT500 '16",
-     "image": "/storage/car_thumbnails/car3349.png",
+     "name": "Audi RS 5 Turbo DTM '19",
+     "image": "/storage/car_thumbnails/car3523.png",
      "entries": 3
     },
     {
-     "name": "Audi RS 5 Turbo DTM '19",
-     "image": "/storage/car_thumbnails/car3523.png",
+     "name": "Lexus RC F GT500 '16",
+     "image": "/storage/car_thumbnails/car3349.png",
      "entries": 3
     }
    ]
