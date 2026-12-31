@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2026-12-30T22:15:02Z",
+ "actualizado": "2026-12-31T06:54:26Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -58,14 +58,14 @@
    "meta_car": {
     "name": "Mazda Atenza Gr.4",
     "image": "/storage/car_thumbnails/car3256.png",
-    "entries": 92
+    "entries": 93
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "Nissan GT-R Gr.4",
      "image": "/storage/car_thumbnails/car2161.png",
-     "entries": 6
+     "entries": 5
     },
     {
      "name": "Dodge Viper Gr.4",
@@ -185,19 +185,19 @@
    "meta_car": {
     "name": "BMW M6 GT3 Sprint Model '16",
     "image": "/storage/car_thumbnails/car3221.png",
-    "entries": 58
+    "entries": 55
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 17
+     "entries": 16
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 11
+     "entries": 15
     },
     {
      "name": "Volkswagen Beetle Gr.3",
