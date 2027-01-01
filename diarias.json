@@ -1,6 +1,6 @@
 {
  "estado": "ok",
- "actualizado": "2027-01-01T12:58:21Z",
+ "actualizado": "2027-01-01T22:20:54Z",
  "fuente": "GT GridStats · gt-gridstats.com",
  "carreras": [
   {
@@ -58,18 +58,18 @@
    "meta_car": {
     "name": "Mazda Atenza Gr.4",
     "image": "/storage/car_thumbnails/car3256.png",
-    "entries": 97
+    "entries": 98
    },
    "car_total": 100,
    "other_cars": [
     {
-     "name": "Dodge Viper Gr.4",
-     "image": "/storage/car_thumbnails/car3249.png",
-     "entries": 2
-    },
-    {
      "name": "Nissan GT-R Gr.4",
      "image": "/storage/car_thumbnails/car2161.png",
+     "entries": 1
+    },
+    {
+     "name": "Dodge Viper Gr.4",
+     "image": "/storage/car_thumbnails/car3249.png",
      "entries": 1
     }
    ]
@@ -185,19 +185,19 @@
    "meta_car": {
     "name": "BMW M6 GT3 Sprint Model '16",
     "image": "/storage/car_thumbnails/car3221.png",
-    "entries": 54
+    "entries": 49
    },
    "car_total": 100,
    "other_cars": [
     {
      "name": "HRC Prelude Gr.3",
      "image": "/storage/car_thumbnails/car3657.png",
-     "entries": 18
+     "entries": 22
     },
     {
      "name": "BMW M6 GT3 Endurance Model '16",
      "image": "/storage/car_thumbnails/car3218.png",
-     "entries": 12
+     "entries": 10
     },
     {
      "name": "Volkswagen Beetle Gr.3",
@@ -205,14 +205,14 @@
      "entries": 7
     },
     {
-     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
-     "image": "/storage/car_thumbnails/car2185.png",
+     "name": "Porsche 911 GT3 R (992) '22",
+     "image": "/storage/car_thumbnails/car3600.png",
      "entries": 3
     },
     {
-     "name": "Porsche 911 GT3 R (992) '22",
-     "image": "/storage/car_thumbnails/car3600.png",
-     "entries": 2
+     "name": "Mitsubishi Lancer Evolution Final Edition Gr.3",
+     "image": "/storage/car_thumbnails/car2185.png",
+     "entries": 3
     }
    ]
   },
